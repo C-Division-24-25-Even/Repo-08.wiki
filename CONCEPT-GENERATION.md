@@ -1,3 +1,5 @@
+
+### MORPHOLOGICAL CHART
 | Serial number | SubFunctions   | Means 1 | Means 2 | Means 3 | Means 4 | Means 5 |
 |---------------|---------------|---------------|----------|----------|----------|----------|
 | 1| Box transfer| Conveyor belt| Step wise belt| Non linear| Linkage mechanism | Roller|
