@@ -20,3 +20,9 @@
 | 18 | 2 | 5/6/25 | t-shape | Acrylic sheet (3mm) | Area=320.35mm^2 | 2 |
 | 19 | 2 | 5/6/25 | slider | Acrylic sheet (3mm) | | 2 |
 | 20 | 2 | 5/6/25 | Nylon rods | Nylon Rods | D=10mm<br>L=50cm | 1 |
+| 21 | 2 | 5/6/25 | Screw | Screws 15mm length | M5<br>l=15mm | 5 |
+| 22 | 2 | 5/6/25 | Nuts | Nuts 5mm | 5mm | 5 |
+| 23 | 2 | 6/6/25 | Screw | Screw 18mm length | &Phi; 3m<br>l=18mm | 18 |
+| 24 | 2 | 6/6/25 | Nuts | nuts 08mm | 8mm | 15 |
+| 25 | 2 | 6/6/25 | Screw | Screws 75mm length | 8m<br>l=75mm | 2 |
+| 26 | 2 | 6/6/25 | Nuts | Nuts | l=75mm | 2 |
